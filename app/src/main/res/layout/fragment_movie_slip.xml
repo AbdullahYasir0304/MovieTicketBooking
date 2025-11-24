@@ -1,0 +1,59 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/txtMovieSlipName"
+        android:text="Movie:"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:padding="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/txtSlipSeats"
+        android:text="Seats:"
+        android:textSize="20sp"
+        android:padding="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/txtSlipPrice"
+        android:text="Total:"
+        android:textSize="20sp"
+        android:padding="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <TextView
+        android:id="@+id/txtTicketNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ticket No: "
+        android:textSize="18sp"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnSlipDone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Done"
+        android:padding="12dp"
+        android:backgroundTint="#8000FF"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="40dp" />
+    <Button
+        android:id="@+id/btnTakeScreenshot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Take Screenshot"
+        android:padding="12dp"
+        android:backgroundTint="#8000FF"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>

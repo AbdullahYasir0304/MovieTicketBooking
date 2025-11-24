@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1006031488170",
+    "project_id": "movieticketbookingsmd",
+    "storage_bucket": "movieticketbookingsmd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1006031488170:android:460fe45a66fd775e8f7cd3",
+        "android_client_info": {
+          "package_name": "com.zsquare.movieticketbooking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTGcINKZOvp05GWIDG9kWmTLJISuQyr2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
